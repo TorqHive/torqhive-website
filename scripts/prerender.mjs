@@ -90,6 +90,20 @@ async function run() {
   const { blogPosts, products } = await loadData();
   let count = 0;
 
+  // Server-rendered index for /blog so the article list exists in the static HTML.
+  const blogIndexList = `
+        <ul style="list-style: none; padding: 0; margin-top: 32px; display: grid; gap: 16px;">
+${blogPosts
+  .map(
+    (post) => `          <li style="border: 1px solid #e5e7eb; border-radius: 8px; padding: 18px 20px;">
+            <a href="/blog/${post.slug}" style="font-size: 19px; font-weight: 600; color: #111827; text-decoration: none; display: block; margin-bottom: 6px;">${escapeHtml(post.title)}</a>
+            <p style="margin: 0 0 8px; font-size: 13px; color: #6b7280;">${escapeHtml(post.category)} &bull; ${escapeHtml(post.date)} &bull; ${escapeHtml(post.readTime)}</p>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4b5563;">${escapeHtml(post.excerpt)}</p>
+          </li>`
+  )
+  .join('\n')}
+        </ul>`;
+
   // 1. Static Pages
   const staticPages = [
     {
@@ -144,6 +158,7 @@ async function run() {
         </nav>
         <h1>${escapeHtml(page.heading)}</h1>
         <p style="font-size: 16px; color: #4b5563; line-height: 1.6; margin-top: 12px;">${escapeHtml(page.intro)}</p>
+        ${page.route === '/blog' ? blogIndexList : ''}
       </main>
     `;
 
