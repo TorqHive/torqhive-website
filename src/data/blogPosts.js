@@ -10,6 +10,303 @@ export const blogCategories = [
 
 export const blogPosts = [
     {
+    slug: "non-marring-lug-nut-socket-sleeve-shear-and-bore-clearance",
+    title: "Non-Marring Lug Nut Sockets: Sleeve Shear, Bore Clearance and What a Wheel Protector Cannot Fix",
+    date: "Dec 10, 2026",
+    category: "Material & Engineering",
+    readTime: "11 min read",
+    author: "TorqHive Engineering Team",
+    coverImage: "/assets/images/products/TH-044/hero-web.webp",
+    excerpt: "A wheel protector socket is a thin-wall impact socket with a plastic sleeve that has to survive being spun at impact speed against an aluminium rim. The complaints are never about the steel. They are about the sleeve walking off, splitting, or making the socket too big for the lug bore.",
+    tags: [
+      "non-marring lug nut socket",
+      "wheel protector impact socket",
+      "thin wall lug nut socket clearance",
+      "socket sleeve replacement",
+      "ASME B107.110 thin wall socket"
+    ],
+    content: `
+      <h2>The complaint is always the same, and it is never about the steel</h2>
+      <p>Search for wheel protector sockets and the positive reviews are short. The negative ones are detailed, and they describe a specific part failing: the sleeve. In <a href="https://www.reddit.com/r/MechanicAdvice/comments/m0kwh3/lugnut_socket_yeah_right_second_one_broken_in_as/">an r/MechanicAdvice thread titled "Lugnut socket, yeah right. Second one broken in as many weeks"</a>, the poster writes off wheel-protecting sockets entirely: "Don't get these wheel protecting sockets. They fail quick." That is a technician reporting a repeat failure, not a preference.</p>
+      <p>The cost of that failure lands on the shop. In <a href="https://www.reddit.com/r/AskAMechanic/comments/1gpzoqp/every_shop_scratches_my_wheels/">an r/AskAMechanic thread where the owner says every shop scratches his wheels</a>, the answer names the tool that is supposed to prevent it: "they make lug nut sockets that have a plastic sleeve." In <a href="https://www.reddit.com/r/MechanicAdvice/comments/193kck5/lug_nut_socket_damage_to_rim/">an r/MechanicAdvice post about lug nut socket damage to a rim</a>, the damage is documented from the customer side, which is where a wheel claim usually starts.</p>
+      <p>So the product category exists because of a real liability, and it underperforms because of one small plastic component. This article is about that component, the clearance it costs you, and the specification a distributor should write before putting a private-label wheel socket on a container.</p>
+
+      <h2>The sleeve is a bearing, not a coating</h2>
+      <p>The distinction matters more than any marketing adjective. A cosmetic coating is bonded to the steel and moves with it. A correctly designed sleeve is a separate ring that is free to rotate on the socket body, so that when the socket spins against the wheel face the plastic stays still and the steel rotates inside it. In <a href="https://www.reddit.com/r/MilwaukeeTool/comments/1lken6i/has_anyone_been_able_to_remove_the_sleeve_without/">an r/MilwaukeeTool thread about removing the sleeve from a lug nut socket</a>, the reply states the design intent directly: "the sleeve is supposed to spin on the socket so it doesn't mar the wheel."</p>
+      <p>Milwaukee's own launch material for its 1/2 in. drive lug nut wheel sockets describes the same architecture: an ARMOR-GUARD sleeve described as a durable plastic covering intended to resist cracking and shredding, a separate plastic insert inside the socket to protect the lug nut face, thin walls for access in tight lug recesses, and compliance with ASME B107.110-2019 for 1/2 in. drive thin wall sockets. The sleeve is also colour-coded to separate metric from SAE. That is a useful parts-list description of the whole product family, and it tells you the sleeve is a wear part with its own durability claim rather than a decorative skin.</p>
+
+      <h2>Bore clearance: the sleeve spends the clearance you bought</h2>
+      <p>Every millimetre of sleeve wall is a millimetre of radial clearance removed from the space between the socket body and the wheel's lug bore. A wheel protector socket is therefore a compromise between two clearances that pull in opposite directions:</p>
+      <ul>
+        <li><strong>Steel wall at the hex:</strong> thinner steel means more room for the sleeve and easier access into a deep, narrow lug recess, but less material carrying the impact load.</li>
+        <li><strong>Sleeve wall:</strong> thicker plastic survives more abuse and insulates the rim better, but eats the bore clearance that the thin wall was supposed to provide.</li>
+      </ul>
+      <p>Users hit this limit in practice. On a <a href="https://bobistheoilguy.com/forums/threads/seeking-recommendations-for-non-marring-lug-nut-socket-prefer-usa-made.307450/">Bob Is The Oil Guy forum thread asking for non-marring lug nut socket recommendations</a>, one reply is blunt about the trade: "the plastic sleeve on the outside just makes the socket bigger," and the writer falls back to a thin-wall chrome six-point socket when clearance is the binding constraint. That is the correct engineering answer for a tight bore, and the wrong answer for a customer's wheel finish, which is exactly the conflict a distributor has to resolve in the catalogue rather than in the shop.</p>
+      <p>A practical consequence: do not assume that a 21 mm and a 22 mm wheel protector socket are interchangeable on an aftermarket wheel with a narrow lug recess. The hex size fits the nut; the sleeve outside diameter decides whether the tool reaches the nut at all. Where the recess is the constraint, the honest options are a thinner sleeve, a shallow rather than deep body, or a non-sleeved thin-wall impact socket plus a protective insert - not a hammer.</p>
+
+      <h2>Three ways to hold a sleeve on, and how each one fails</h2>
+      <p>Sleeve retention is the whole reliability story, and it is the part that is cheapest to get wrong at the factory. The table below is the specification comparison we use when auditing supplier samples.</p>
+      <div class="blog-table-scroll" role="region" aria-label="Comparison table" tabindex="0">
+        <table>
+          <thead>
+            <tr>
+              <th>Retention method</th>
+              <th>How it works</th>
+              <th>Typical failure</th>
+              <th>Practical note</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Free-spinning press-fit ring</td>
+              <td>Ring is a light interference fit on a machined groove, free to rotate but axially trapped</td>
+              <td>Splits along the mould line, then walks forward off the body</td>
+              <td>Best marring protection; the groove and ring wall thickness are the quality variables</td>
+            </tr>
+            <tr>
+              <td>Bonded sheath (adhesive)</td>
+              <td>Plastic sleeve glued to the socket body</td>
+              <td>Adhesive shears under impact heat, sleeve spins with the tool and scuffs the rim</td>
+              <td>Cheapest to assemble; fails into the exact condition the product was sold to prevent</td>
+            </tr>
+            <tr>
+              <td>Internal insert only</td>
+              <td>No outer sleeve; a plastic or elastomer insert sits inside the hex</td>
+              <td>Nothing to split, but the socket body itself can still mark the wheel</td>
+              <td>Protects the lug nut face, not the rim; pair with care around the wheel face</td>
+            </tr>
+            <tr>
+              <td>Thin-wall socket plus consumable wrap</td>
+              <td>Tape or foam wrapped by the technician</td>
+              <td>Wrap migrates, melts, or leaves residue</td>
+              <td>Field workaround, not a product; fine for a single wheel, not for a shop standard</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Two details separate a sleeve that lasts from one that does not. First, the sleeve must not be in load path: if the sleeve is pinched between the socket shoulder and the wheel face when the nut breaks loose, it takes axial force it was never designed for and splits at the mould seam. Second, the plastic has to tolerate the heat generated by an impact wrench running a lug nut off in a few seconds; a sleeve that softens will stretch, spin, and lose its interference fit even without cracking.</p>
+
+      <h2>What the sleeve does not change: torque and the steel underneath</h2>
+      <p>A sleeve does not reduce the torque delivered to the nut in any measurable way. It is not in the drive path. What does change the outcome is the steel the sleeve is wrapped around, and that is where cheap wheel socket programmes cut corners.</p>
+      <p>Wheel protector sockets are sold as impact tools, so the body should be an impact-grade alloy - chrome-molybdenum is the common choice, and it is what GEARWRENCH specifies for its 3 Piece 1/2 in. Drive High-Strength Wheel Protector Impact Socket Set (17, 19 and 21 mm, manganese phosphate finish, ASME B107.33M). Chrome-vanadium bodies also appear in this category, including low-cost sets that still use the words impact and wheel protector in the title. A Cr-V socket driven by an impact wrench is being used outside its design envelope, and the sleeve will not prevent the hex from cracking.</p>
+      <p>The dimensional benchmark is equally concrete. Milwaukee states compliance with ASME B107.110-2019 for 1/2 in. drive thin wall sockets, and thin wall is the property that makes the product usable at all. A supplier that cannot name the standard it tests against, or the drive size and size range it is claiming thin wall for, is asking you to accept the sleeve as a substitute for the socket specification. It is not.</p>
+      <p>For the impact-grade body itself, our own <a href="/products/TH-044">3-piece non-marring wheel protector lug nut socket set</a> is built on the same principle: outer sleeve for the rim, internal insert for the nut face, thin wall for recess access. Where a vehicle needs a larger commercial wheel nut, the <a href="/products/TH-053">1/2 in. drive 33 mm deep impact wheel nut socket</a> covers the heavy-duty case, and a <a href="/products/TH-048">damaged lug nut and bolt extractor impact set</a> belongs in the same drawer for the nut that is already rounded before the socket arrives.</p>
+
+      <h2>The specification to put on the purchase order</h2>
+      <p>Distributors tend to write sleeve colour into the spec and leave retention out. Invert that. The following is the minimum we would accept for a private-label wheel protector programme:</p>
+      <div class="blog-table-scroll" role="region" aria-label="Comparison table" tabindex="0">
+        <table>
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Requirement</th>
+              <th>Verification</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Socket body alloy</td>
+              <td>Impact-grade Cr-Mo for impact use; Cr-V only if the SKU is explicitly hand-tool rated</td>
+              <td>Mill certificate plus hardness check on sample</td>
+            </tr>
+            <tr>
+              <td>Wall classification</td>
+              <td>Thin wall, declared per drive size and size range</td>
+              <td>Statement of compliance to ASME B107.110-2019 thin wall sockets</td>
+            </tr>
+            <tr>
+              <td>Sleeve retention</td>
+              <td>Free-spinning ring, axially trapped in a machined groove; no adhesive-only assembly</td>
+              <td>Pull-off test and 60-second spin test on a scrap wheel or steel plate</td>
+            </tr>
+            <tr>
+              <td>Internal insert</td>
+              <td>Present, retained, and not protruding into the hex depth</td>
+              <td>Fit check with a production lug nut, not a test bar</td>
+            </tr>
+            <tr>
+              <td>Sleeve outside diameter</td>
+              <td>Published per size, so buyers can compare against OEM lug bore dimensions</td>
+              <td>Micrometer on 10 pieces per lot; record min and max</td>
+            </tr>
+            <tr>
+              <td>Marking</td>
+              <td>Size legible after plating; laser or ink-filled stamp, not ink pad only</td>
+              <td>Wipe test with solvent on 10 pieces</td>
+            </tr>
+            <tr>
+              <td>Spare sleeves</td>
+              <td>Available as a service part with a stated part number</td>
+              <td>Confirm with the factory before tooling is cut</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The spare sleeve line is the one buyers skip and then regret. A sleeve is a consumable on a tool that a tire shop may cycle hundreds of times a week. If the sleeve cannot be replaced, the whole socket becomes a consumable, and the lifetime warranty conversation changes character completely.</p>
+
+      <h2>Field rules that keep the sleeve alive</h2>
+      <ul>
+        <li><strong>Match the drive, not just the hex.</strong> A 1/2 in. drive impact wrench on a 3/8 in. drive adapter overloads the smaller socket, sleeve or not.</li>
+        <li><strong>Start the nut by hand or at low speed.</strong> Most sleeve damage happens in the first second, when the socket is not yet seated square on the nut and the sleeve shoulder catches the wheel face.</li>
+        <li><strong>Inspect the sleeve at the start of every wheel service.</strong> A split that has not yet walked off the body is a five-second replacement; a split that has walked off is a rim claim.</li>
+        <li><strong>Keep the internal insert.</strong> Removing it because it makes the socket feel tight defeats half the product; if a nut will not seat, the socket is the wrong size or the nut is swollen.</li>
+        <li><strong>Do not hammer a tight socket onto a nut.</strong> Deforming the hex opening turns a cosmetic problem into a damaged fastener, and no sleeve survives that.</li>
+      </ul>
+
+      <h2>Bottom line for buyers</h2>
+      <p>Sleeve failure is the defining defect of this product category, and it is a manufacturing and specification problem rather than an inherent limitation. A free-spinning, mechanically trapped ring on an impact-grade, thin-wall body does the job. Adhesive-bonded plastic on an unclassified body does not, however good the colour coding looks in a catalogue photo. Ask for the retention method, the wall classification and the sleeve outside diameter in writing, and the difference between a wheel protector and a wheel scratcher becomes a line item instead of a complaint.</p>
+    `,
+    relatedProducts: ["TH-044", "TH-053", "TH-048"],
+    seoTitle: "Non-Marring Lug Nut Sockets: Sleeve Shear and Bore Clearance",
+    metaDescription: "Why wheel protector lug nut sockets fail at the sleeve instead of the steel, how much bore clearance the sleeve costs, and the retention spec distributors should demand.",
+  },
+    {
+    slug: "socket-lot-incoming-inspection-proof-torque-and-aql",
+    title: "Socket Lot Incoming Inspection: Proof Torque, AQL Sampling and the Checks Distributors Skip",
+    date: "Dec 10, 2026",
+    category: "OEM & Sourcing",
+    readTime: "13 min read",
+    author: "TorqHive Engineering Team",
+    coverImage: "/assets/images/products/TH-073/hero-web.webp",
+    excerpt: "When a brand-new socket cracks on its first nut, the buyer blames the brand and the brand blames luck. Both are avoiding the actual question: what did the incoming inspection plan test, on how many pieces, against which clause of ASME B107.110?",
+    tags: [
+      "socket incoming inspection",
+      "proof torque test ASME B107.110",
+      "AQL 2.5 sampling plan",
+      "socket lot acceptance criteria",
+      "impact socket quality control"
+    ],
+    content: `
+      <h2>Out-of-box failures are an inspection failure before they are a brand failure</h2>
+      <p>Tool forums are full of first-use failures, and the details are consistent enough to be diagnostic rather than anecdotal. In <a href="https://www.reddit.com/r/Tools/comments/1v9taua/brand_new_bahco_socket_set_broke/">an r/Tools thread about a brand new Bahco socket set</a>, the buyer reports a 24 mm socket cracking on its first use out of a set that cost roughly 350 US dollars. In <a href="https://www.reddit.com/r/Tools/comments/1y838fu/craftsman_tools_quality_drop_poor_qc/">a recent r/Tools thread on Craftsman quality control</a>, the complaint is not one bad tool but variation across a set bought at a promotional price. <a href="https://www.reddit.com/r/Tools/comments/1xjs489/consequences_of_going_cheaper/">A thread on the consequences of going cheaper</a> puts the sourcing lesson in one line: avoid the unbranded bin of random sizes.</p>
+      <p>The counter-argument also appears, and it is technically correct: not every deformation is a defect. In <a href="https://www.reddit.com/r/Tools/comments/w0ttzq/is_this_a_sign_of_low_quality_impact_socket_or/">an r/Tools thread asking whether wear on an impact socket means low quality</a>, the reply explains that impact sockets are intentionally softer so they yield instead of shattering. A distributor therefore has two failure signatures to separate - a socket that should have passed proof torque and did not, and a socket that is behaving exactly as a tough, yielding impact tool is designed to behave.</p>
+      <p>Separating them requires a plan. This article sets out the plan we would accept on a socket lot: what to test, how many pieces, and against which clause.</p>
+
+      <h2>Proof torque is a pass mark, not a working limit</h2>
+      <p>ASME B107.110-2019 is the current US standard for socket wrenches, handles and attachments, and it sets a minimum proof torque for each drive size and across-flats size. The 2012 edition was a consolidation of seven earlier standards - B107.1, B107.2, B107.5M, B107.10, B107.12, B107.33M and B107.34 - which is why an impact socket set may still be labelled B107.2 or B107.33M by a brand that has not updated its catalogue copy: the impact clauses now sit inside B107.110 rather than in a separate document. The test applies one slow, controlled twist to the socket on a test mandrel. To pass, the socket must not crack and must not take a permanent set that affects function. The standard is explicit that this value is not a safe working torque and not a breaking point; it is a floor that the material, heat treatment and geometry must clear.</p>
+      <p>That distinction explains the most common misunderstanding in the category. An impact wrench rated at 500 ft-lb does not require a socket rated to 500 ft-lb, because the wrench number is the maker's own figure for a rapid series of blows and the socket number is a single slow static twist. The impact socket is also not the weak link in that comparison: the drive square is. Past a certain socket size, the required proof torque levels off because the square drive, not the hex, is carrying the load.</p>
+      <p>Here is a working extract of the B107.110-2019 values, in metric sizes, as published by Capri Tools from the standard:</p>
+      <div class="blog-table-scroll" role="region" aria-label="Comparison table" tabindex="0">
+        <table>
+          <thead>
+            <tr>
+              <th>Drive</th>
+              <th>Across flats</th>
+              <th>Minimum proof torque</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1/4 in.</td>
+              <td>10 mm</td>
+              <td>63 N&#183;m (46 ft-lb)</td>
+            </tr>
+            <tr>
+              <td>3/8 in.</td>
+              <td>13 mm</td>
+              <td>147 N&#183;m (108 ft-lb)</td>
+            </tr>
+            <tr>
+              <td>3/8 in.</td>
+              <td>16 mm (drive-limited top value)</td>
+              <td>237 N&#183;m (175 ft-lb)</td>
+            </tr>
+            <tr>
+              <td>1/2 in.</td>
+              <td>17 mm</td>
+              <td>475 N&#183;m (350 ft-lb)</td>
+            </tr>
+            <tr>
+              <td>1/2 in.</td>
+              <td>19 mm (drive-limited top value)</td>
+              <td>565 N&#183;m (417 ft-lb)</td>
+            </tr>
+            <tr>
+              <td>3/4 in.</td>
+              <td>24 mm</td>
+              <td>1,085 N&#183;m (800 ft-lb)</td>
+            </tr>
+            <tr>
+              <td>1 in.</td>
+              <td>36 mm</td>
+              <td>2,712 N&#183;m (2,000 ft-lb)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Note what this table does to a purchasing conversation. If your supplier's only quality claim is a packaging line reading "exceeds ANSI", you can now ask a specific question: at which size and drive does the lot meet the minimum, and what was the recorded test torque. A 19 mm 1/2 in. drive socket that survives 300 N&#183;m has not passed; it has merely not failed yet.</p>
+
+      <h2>The rig conditions change the result, so specify the rig</h2>
+      <p>Two labs can run the same socket to the same nominal torque and get different verdicts if the fixtures differ. Both ISO 1711-1, which specifies minimum Rockwell hardness and torsional strength for hand-operated wrenches and sockets, and published supplier test procedures converge on the same requirements: the socket is driven on a square mandrel of hardness not less than 55 HRC, the mandrel's nominal across-flats is controlled to a defined fit, the socket is fully seated, the mandrel and drive square are kept coaxial, and torque is applied smoothly rather than by impact.</p>
+      <p>One supplier's published method adds the tolerances that matter for a purchase specification: an h8 mandrel fit, a 15 to 30 degree chamfer on the mandrel, torque measured to plus or minus 2.5 percent accuracy, and a post-test inspection for deformation or loss of function. Those four numbers are what turn "we proof test every lot" into an auditable claim. If a factory cannot state its mandrel hardness, its measurement accuracy and whether the load was applied statically, the test result is not comparable to the standard and certainly not comparable to your last supplier.</p>
+      <p>Beyond the single proof twist, B107.110 includes a cycle test run below the proof value, to check that the socket does not degrade over repeated loadings. For distributors, this is the clause that predicts field returns better than proof torque does, because a socket that passes one static twist and loosens its hex after a thousand cycles will still reach the customer's toolbox.</p>
+
+      <h2>Hardness: two failure signatures, two different corrections</h2>
+      <p>Hardness is the cheapest process control a factory has and the fastest way for a buyer to see whether heat treatment is under control. The standard sets minimum Rockwell hardness values; the supplier's control plan should set a working window with both a floor and a ceiling, because both directions fail.</p>
+      <ul>
+        <li><strong>Too soft:</strong> the hex walls yield, the opening grows, the socket rounds the fastener and eventually spins. This is the classic under-hardened hand socket and it is what a proof torque test catches as permanent deformation.</li>
+        <li><strong>Too hard:</strong> the socket holds its shape and then cracks, often at the corner of the drive square or along a broach corner. Impact sockets are deliberately built tougher and slightly softer than hand sockets for this reason, which is why a hard, glassy impact socket is not an upgrade.</li>
+        <li><strong>Inconsistent within a lot:</strong> the most expensive outcome, because sampling passes on average while individual pieces fail in the field. This is the pattern behind most forum reports of a set where three sockets are fine and one cracked.</li>
+      </ul>
+      <p>The practical control is a hardness reading on every sampled piece plus a recorded lot range, not a single coupon result. If the range is wide, the heat treatment furnace load was not uniform, and no amount of final inspection fixes that.</p>
+
+      <h2>AQL sampling: how many pieces, and what counts as a defect</h2>
+      <p>ANSI/ASQ Z1.4 is the sampling standard that most inspection agencies and most factories already work to, and the common consumer-goods convention is AQL 0 for critical defects, 2.5 for major and 4.0 for minor at general inspection level II. Those defaults are a starting point, not a specification, and they are the wrong defaults for a socket if the defect classes are copied from a consumer product.</p>
+      <p>The defect classification has to be rewritten for the failure that actually hurts: a socket that fits and looks right but cannot carry the load. Our classification for a socket lot:</p>
+      <div class="blog-table-scroll" role="region" aria-label="Comparison table" tabindex="0">
+        <table>
+          <thead>
+            <tr>
+              <th>Class</th>
+              <th>Socket-specific defects</th>
+              <th>Suggested AQL</th>
+              <th>Why</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Critical</td>
+              <td>Crack visible after proof torque; hex size outside tolerance; wrong alloy or no mill certificate; drive square undersize</td>
+              <td>0</td>
+              <td>Each of these produces a field failure or a fastener-damage claim, not a cosmetic complaint</td>
+            </tr>
+            <tr>
+              <td>Major</td>
+              <td>Permanent set after proof test; hardness outside control window; chrome or phosphate adhesion failure; socket will not seat on the fastener</td>
+              <td>2.5</td>
+              <td>Functional but not immediately visible; these are the returns that arrive three months later</td>
+            </tr>
+            <tr>
+              <td>Minor</td>
+              <td>Marking illegible after plating; flash on a non-functional surface; case scuff; insert or sleeve colour mismatch</td>
+              <td>4.0</td>
+              <td>Cosmetic or labelling only; a rework decision rather than a rejection</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Two sampling rules that are worth writing into the PO explicitly. First, sample across the size range rather than at random from the carton: a set-level defect usually lives in the largest two sizes, because that is where the forging and broaching are hardest to control. Second, sample per production lot or per heat-treat batch, not per shipment. One shipment can contain three heat-treat loads, and averaging them hides exactly the variation you are buying insurance against.</p>
+
+      <h2>The five checks that get skipped</h2>
+      <ol>
+        <li><strong>Dimensional check against the dimensional standard, not the catalogue.</strong> Socket dimensions are governed by DIN 3124 and ISO 2725-1; the strength and hardness of hand sockets by DIN ISO 1711-1, and impact sockets by ISO 1711-2. A factory that quotes only a strength standard has not told you whether the hex will fit the fastener.</li>
+        <li><strong>Coating adhesion, not coating appearance.</strong> Coated surfaces are commonly assessed with a file or grind-saw test per ASTM B571. Peeling chrome is a safety issue before it is an aesthetic one, and it is invisible in a photograph.</li>
+        <li><strong>Marking durability after plating.</strong> A size marking that wipes off with solvent destroys the one piece of information a technician needs at arm's length. Test it with solvent on the sample, every lot.</li>
+        <li><strong>Cycle test on a sample, not just proof torque.</strong> One static twist per lot proves the material; a modest cycle test proves the process. This is where a supplier who has actually read B107.110 differs from one who has read the cover.</li>
+        <li><strong>Batch traceability on the tool itself.</strong> If a lot fails six months later, a batch mark is the difference between a targeted recall and a blanket one. Ask where the batch mark is and photograph it on the sample.</li>
+      </ol>
+
+      <h2>Where this fits the catalogue</h2>
+      <p>The failure modes above are not hypothetical for impact programmes, where the load path is the drive square and the cycle count is high. Our <a href="/products/TH-073">32-piece 1/2 in. drive Cr-Mo impact socket set</a> and the <a href="/products/TH-091">industrial 3/4 in. drive heavy-duty socket set</a> are specified around that load path, and a <a href="/products/TH-092">torque wrench calibration tester rated to 100 N&#183;m</a> is the in-house instrument that lets a distributor verify the low end of the range without sending every sample to a lab.</p>
+
+      <h2>Bottom line for buyers</h2>
+      <p>An out-of-box socket failure is not bad luck, and it is not proof that a brand has collapsed. It is evidence that a lot was accepted without a proof torque result, a hardness range, or a defect classification that treats a load-bearing failure as critical. Write the clause, name the fixture, sample by heat-treat batch, and ask for the recorded torque rather than the word "exceeds". That is the whole difference between buying sockets and buying a warranty problem.</p>
+    `,
+    relatedProducts: ["TH-073", "TH-091", "TH-092"],
+    seoTitle: "Socket Lot Incoming Inspection: Proof Torque and AQL Sampling",
+    metaDescription: "How distributors should inspect socket lots: ASME B107.110-2019 proof torque values, hardness windows, ANSI/ASQ Z1.4 defect classes, and the five checks most buyers skip.",
+  },
+    {
     slug: "extendable-ratchet-handle-lock-collar-tube-torsion",
     title: "Extendable Ratchet Handles: Lock Collar Play, Tube Torsion and Where the Extra Length Goes",
     date: "Dec 09, 2026",
